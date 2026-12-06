@@ -239,6 +239,7 @@ On-chain fund management platforms.
 - [Nansen](https://nansen.ai) - On-chain analytics with labeled wallets (tracks smart money)
 - [Arkham](https://arkaham.com) - Track entities and wallets
 - [Glassnode](https://glassnode.com) - On-chain metrics and market intelligence
+- [Deribit Crypto Options Vol MCP](https://github.com/theluckystrike/deribit-crypto-options-vol-mcp) - Free zero-key MCP server for BTC and ETH options implied volatility, DVOL index, and perpetual funding rates
 
 <a name="misc" />
 
