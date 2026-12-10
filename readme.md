@@ -272,6 +272,7 @@ Bringing traditional assets on-chain.
 - [Bankless](https://bankless.com) - Newsletter and podcast
 - [The Defiant](https://thedefiant.io) - DeFi news
 - [DeFi Reddit](https://www.reddit.com/r/defi/) - Community discussions
+- [Onchainpulse](https://www.onchainpulse.network) - Developer news from DeFi and Ethereum teams like Aave, Uniswap, Morpho and rekt.news, with RSS and a weekly digest
 
 ### Learning
 - [Finematics](https://finematics.com) - Educational videos
