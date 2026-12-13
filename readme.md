@@ -210,10 +210,12 @@ On-chain fund management platforms.
 - [DeFi Saver](https://defisaver.com) - Automation for lending positions (MakerDAO, Aave, Compound)
 - [Revert Finance](https://revert.finance) - Manage Uniswap V3 liquidity
 - [Instadapp](https://instadapp.io) ([source code](https://github.com/Instadapp)) - Smart wallet for advanced DeFi interactions
+- [FTL](https://ftl.holosol.xyz) ([source code](https://github.com/staccDOTsol/ftl), [docs](https://ftl.holosol.xyz/llms.txt)) - Real-time 37-DEX Solana LP firehose and non-custodial atomic lp-zap v4 transaction composer
 
 ### Developer Infrastructure
 - [The Graph](https://thegraph.com) ([source code](https://github.com/graphprotocol), [docs](https://thegraph.com/docs/)) - Index and query blockchain data
 - [WalletConnect](https://walletconnect.com) ([source code](https://github.com/WalletConnect), [docs](https://docs.walletconnect.com/)) - Connect wallets to dapps
+- [Holosol SuperRPC](https://holosol.xyz) ([source code](https://github.com/staccDOTsol/holosol-iaas), [docs](https://holosol.xyz/llms.txt)) - Zero-signup 14-chain Solana and EVM JSON-RPC, WSS, and Yellowstone gRPC gateway with 100x+ limits, x402 v2 pay-per-call, and Zero-SDK /x402/claim session URLs
 
 <a name="analytics" />
 
