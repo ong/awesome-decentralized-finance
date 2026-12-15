@@ -238,8 +238,8 @@ On-chain fund management platforms.
 - [Messari](https://messari.io) - Research reports and protocol data
 - [Nansen](https://nansen.ai) - On-chain analytics with labeled wallets (tracks smart money)
 - [Arkham](https://arkaham.com) - Track entities and wallets
-- [Glassnode](https://glassnode.com) - On-chain metrics and market intelligence(https://bloopa.net) - Free live crypto bubble chart using CoinGecko data refreshed about every 60 seconds, plus token
-- - [Bloopa](https://bloopa.net) - Free live crypto bubble chart using CoinGecko data refreshed about every 60 seconds, plus token unlocks and staking rate pages.unlocks and staking rate pages.
+- [Glassnode](https://glassnode.com) - On-chain metrics and market intelligence
+- [Bloopa](https://bloopa.net) - Free live crypto bubble chart using CoinGecko data refreshed about every 60 seconds, plus token unlocks and staking rate pages.
 
 <a name="misc" />
 
