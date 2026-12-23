@@ -271,6 +271,7 @@ Bringing traditional assets on-chain.
 ### News & Media
 - [Bankless](https://bankless.com) - Newsletter and podcast
 - [The Defiant](https://thedefiant.io) - DeFi news
+- [Mooncatcher Wire](https://www.mooncatcherwire.com) - Free live crypto news wire ranked by market impact
 - [DeFi Reddit](https://www.reddit.com/r/defi/) - Community discussions
 
 ### Learning
