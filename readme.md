@@ -214,6 +214,7 @@ On-chain fund management platforms.
 ### Developer Infrastructure
 - [The Graph](https://thegraph.com) ([source code](https://github.com/graphprotocol), [docs](https://thegraph.com/docs/)) - Index and query blockchain data
 - [WalletConnect](https://walletconnect.com) ([source code](https://github.com/WalletConnect), [docs](https://docs.walletconnect.com/)) - Connect wallets to dapps
+- [NyxSynth](https://nyxsynth.com) ([source code](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench), [docs](https://platform.nyxsynth.com/docs)) - Zero-dependency Go 1.27 NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) signature verification and HTTP 402 scoped AI agent settlement harness
 
 <a name="analytics" />
 
