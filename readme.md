@@ -210,6 +210,7 @@ On-chain fund management platforms.
 - [DeFi Saver](https://defisaver.com) - Automation for lending positions (MakerDAO, Aave, Compound)
 - [Revert Finance](https://revert.finance) - Manage Uniswap V3 liquidity
 - [Instadapp](https://instadapp.io) ([source code](https://github.com/Instadapp)) - Smart wallet for advanced DeFi interactions
+- [OpenGrid](https://opengrid.us/solana-grid-bot) ([source code](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot), [docs](https://docs.opengrid.us/)) - Non-custodial automated Solana grid trading on Jupiter, with free paper trading and a hosted MCP server
 
 ### Developer Infrastructure
 - [The Graph](https://thegraph.com) ([source code](https://github.com/graphprotocol), [docs](https://thegraph.com/docs/)) - Index and query blockchain data
