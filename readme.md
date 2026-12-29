@@ -239,6 +239,7 @@ On-chain fund management platforms.
 - [Nansen](https://nansen.ai) - On-chain analytics with labeled wallets (tracks smart money)
 - [Arkham](https://arkaham.com) - Track entities and wallets
 - [Glassnode](https://glassnode.com) - On-chain metrics and market intelligence
+- [HyperWhale](https://hyperwhale.xyz/check) - Free client-side Hyperliquid L1 wallet auditor and whale tracker separating directional positions from market-maker wash volume
 
 <a name="misc" />
 
