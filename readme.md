@@ -95,6 +95,7 @@ Decentralized finance (#defi) is the movement that leverages open source softwar
 Stake PoS assets while keeping them liquid via receipt tokens (e.g., stake ETH, receive stETH to use in DeFi).
 
 ### Ethereum
+- [AdValorem Starknet MCP](https://github.com/ValoremFoundation/advalorem-starknet-civic/tree/main/mcp) - Zero-dependency Python MCP server (13 tools, MIT, stdio + Streamable HTTP) for Starknet Mainnet 2.00% STRK/BTC staking pools, live validator leaderboard, Hyperliquid funding scanner, AVNU Paymaster quotes, and Civic RWA vaults.
 - [Lido](https://lido.fi) ([source code](https://github.com/lidofinance), [docs](https://docs.lido.fi/)) - $10B+ TVL, ~29% of all staked ETH. Liquid token: stETH
 - [Rocket Pool](https://rocketpool.net) ([source code](https://github.com/rocket-pool), [docs](https://docs.rocketpool.net/)) - Most decentralized, 3,800+ independent validators. Liquid token: rETH
 - [Frax Ether](https://frax.finance/frxeth) ([source code](https://github.com/FraxFinance), [docs](https://docs.frax.finance/)) - Dual token system: frxETH (non-yielding) and sfrxETH (yielding)
