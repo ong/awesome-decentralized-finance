@@ -140,7 +140,8 @@ Use staked ETH to secure additional networks beyond Ethereum (earn extra yield b
 - [Gains Network (gTrade)](https://gains.trade) ([source code](https://github.com/GainsNetwork), [docs](https://docs.gains.trade/)) - Synthetic leverage on forex, commodities, stocks
 - [Vertex Protocol](https://vertexprotocol.com) ([docs](https://docs.vertexprotocol.com/)) - Hybrid AMM + orderbook on Arbitrum
 - [Kwenta](https://kwenta.io) ([source code](https://github.com/Kwenta/kwenta), [docs](https://docs.kwenta.io/)) - Perps powered by Synthetix liquidity
-
+- [PRISMA DEX](https://prismadex.xyz) ([source code](https://github.com/collector32/prisma-dex-sdk)) - Zero-KYC self-custodial perpetuals DEX on Arbitrum One with 0.000% retail fees, 25 markets up to 169x (BTC, ETH, SOL, XMR, ZEC, Gold), and 1-click 0% Fee Grid Bots
+  
 ### Options
 - [Lyra](https://lyra.finance) ([source code](https://github.com/lyra-finance), [docs](https://docs.lyra.finance/)) - Options AMM with dynamic pricing
 - [Premia](https://premia.finance) ([source code](https://github.com/Premian-Labs), [docs](https://docs.premia.finance/)) - Peer-to-pool options trading
