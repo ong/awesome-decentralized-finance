@@ -272,6 +272,7 @@ Bringing traditional assets on-chain.
 - [Bankless](https://bankless.com) - Newsletter and podcast
 - [The Defiant](https://thedefiant.io) - DeFi news
 - [DeFi Reddit](https://www.reddit.com/r/defi/) - Community discussions
+- [HODL & File](https://hodlandfile.beehiiv.com) - Plain-English crypto and memecoin tax basics for young traders, plus takes on the week's crypto news.
 
 ### Learning
 - [Finematics](https://finematics.com) - Educational videos
